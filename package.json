@@ -1,0 +1,23 @@
+{
+  "name": "brainrot-tycoon",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc && vite build",
+    "preview": "vite preview",
+    "check": "tsc",
+    "test": "node --test --test-timeout=60000 \"tests/*.test.ts\"",
+    "balance": "node scripts/balance.ts",
+    "make-code": "node scripts/make-code.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6"
+  }
+}
